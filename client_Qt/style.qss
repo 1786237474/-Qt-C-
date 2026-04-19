@@ -1,0 +1,89 @@
+QPushButton {
+    border: none;
+    background: transparent;
+    border-radius:5;
+}
+
+QPushButton:hover {
+    background: rgba(124, 119, 119, 0.44);
+    border-radius:5;
+}
+
+QPushButton#loginButton {
+    background: #79bff5;
+    color: white;
+    border-radius: 10px;
+}
+
+QPushButton#loginButton:hover {
+    background: #64b2f0;
+}
+
+QPushButton#registerButton {
+    background: #79bff5;
+    color: white;
+    border-radius: 10px;
+}
+
+QPushButton#registerButton:hover {
+    background: #64b2f0;
+}
+
+QPushButton#sendButton {
+    background: #79bff5;
+    color: white;
+    border-radius: 10px;
+}
+
+QPushButton#sendButton:hover {
+    background: #64b2f0;
+}
+
+QToolButton {
+    border: none;
+    border-radius:5;
+    background: transparent;
+}
+
+QToolButton:hover {
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 5px;
+}
+
+QLineEdit {
+    border: none;
+    background: transparent;
+}
+
+QLineEdit#msgSearch {
+    border: none;
+    background: #E8EEF7;
+    border-radius:5;
+}
+
+QWidget#navCol {
+    background: #dce7f5;
+    border-right:1px solid #eee;
+}
+
+QPushButton#iconNavButton {
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    padding: 4px;
+}
+
+QPushButton#iconNavButton:hover {
+    background: #F3F3F3;
+}
+
+QPushButton#iconToolButton {
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    padding: 4px;
+}
+
+QPushButton#iconToolButton:hover {
+    background: #F3F3F3;
+}

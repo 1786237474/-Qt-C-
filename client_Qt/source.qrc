@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>style.qss</file>
+        <file>resouce/contact_unused.png</file>
+        <file>resouce/contact_used.png</file>
+        <file>resouce/emoji.png</file>
+        <file>resouce/file.png</file>
+        <file>resouce/image.png</file>
+        <file>resouce/msg_unused.png</file>
+        <file>resouce/msg_used.png</file>
+        <file>resouce/setting_unused.png</file>
+        <file>resouce/setting_used.png</file>
+    </qresource>
+</RCC>
